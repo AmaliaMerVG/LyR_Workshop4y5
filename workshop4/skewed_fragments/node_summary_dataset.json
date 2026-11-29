@@ -1,0 +1,82 @@
+[
+  {
+    "airport_id": "ATL",
+    "out_bag_count": 8054,
+    "in_bag_count": 8009,
+    "net_flow": -45,
+    "avg_weight_kg": 18.47,
+    "lost_frac": 0.0299
+  },
+  {
+    "airport_id": "BAQ",
+    "out_bag_count": 7986,
+    "in_bag_count": 8203,
+    "net_flow": 217,
+    "avg_weight_kg": 18.49,
+    "lost_frac": 0.0264
+  },
+  {
+    "airport_id": "BOG",
+    "out_bag_count": 27458,
+    "in_bag_count": 27734,
+    "net_flow": 276,
+    "avg_weight_kg": 18.5,
+    "lost_frac": 0.0263
+  },
+  {
+    "airport_id": "CLO",
+    "out_bag_count": 8031,
+    "in_bag_count": 8022,
+    "net_flow": -9,
+    "avg_weight_kg": 18.46,
+    "lost_frac": 0.028
+  },
+  {
+    "airport_id": "CTG",
+    "out_bag_count": 8093,
+    "in_bag_count": 8071,
+    "net_flow": -22,
+    "avg_weight_kg": 18.49,
+    "lost_frac": 0.0337
+  },
+  {
+    "airport_id": "JFK",
+    "out_bag_count": 8225,
+    "in_bag_count": 7896,
+    "net_flow": -329,
+    "avg_weight_kg": 18.44,
+    "lost_frac": 0.0315
+  },
+  {
+    "airport_id": "LAX",
+    "out_bag_count": 8040,
+    "in_bag_count": 7993,
+    "net_flow": -47,
+    "avg_weight_kg": 18.4,
+    "lost_frac": 0.0271
+  },
+  {
+    "airport_id": "MAD",
+    "out_bag_count": 7975,
+    "in_bag_count": 8094,
+    "net_flow": 119,
+    "avg_weight_kg": 18.37,
+    "lost_frac": 0.0308
+  },
+  {
+    "airport_id": "MDE",
+    "out_bag_count": 8081,
+    "in_bag_count": 7943,
+    "net_flow": -138,
+    "avg_weight_kg": 18.39,
+    "lost_frac": 0.0293
+  },
+  {
+    "airport_id": "MIA",
+    "out_bag_count": 8057,
+    "in_bag_count": 8035,
+    "net_flow": -22,
+    "avg_weight_kg": 18.61,
+    "lost_frac": 0.0324
+  }
+]
